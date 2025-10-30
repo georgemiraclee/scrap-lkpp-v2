@@ -1,0 +1,9 @@
+{
+    "id": "",
+    "name": "",
+    "page": 2,
+    "dropdown": "25",
+    "url": "https://spse.inaproc.id/pu/lelang?kategoriId=&tahun=2015",
+    "temp_file": "config/scraping_lelang_kategoriId__tahun_2015.txt",
+    "storingdatafile": "data/scraping_lelang_kategoriId__tahun_2015.csv"
+}
